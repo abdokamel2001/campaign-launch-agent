@@ -1,0 +1,352 @@
+{
+  "campaign_spec": {
+    "channel": "meta",
+    "objective": "leads",
+    "brand_name": "TechFlow Inc.",
+    "campaign_name": "Q1 2024 Lead Generation",
+    "geo": [
+      "US",
+      "CA"
+    ],
+    "audience": null,
+    "age_min": null,
+    "age_max": null,
+    "gender": null,
+    "interests": [],
+    "budget_total": 50000.0,
+    "budget_daily": 1500.0,
+    "budget_currency": "USD",
+    "start_date": "2024-02-01",
+    "end_date": "2024-03-31",
+    "landing_page_url": "https://techflow.io/demo-request",
+    "offer": "Free 14-day trial + exclusive whitepaper download",
+    "call_to_action": "Start Your Free Trial",
+    "creative_formats": [
+      "1:1",
+      "9:16",
+      "16:9"
+    ],
+    "creative_count": 6,
+    "primary_kpi": "Cost Per Lead",
+    "secondary_kpis": [
+      "Lead quality score above 7/10",
+      "Demo booking rate above 15%",
+      "Email open rate above 25%"
+    ],
+    "target_cpa": 50.0,
+    "target_roas": null,
+    "notes": null,
+    "priority": null
+  },
+  "validation": {
+    "is_valid": true,
+    "completeness_score": 100.0,
+    "missing_fields": [],
+    "warnings": [
+      "Both start and end dates are in the past — is this a historical campaign?"
+    ],
+    "clarifying_questions": []
+  },
+  "utm_urls": {
+    "default": "https://techflow.io/demo-request?utm_source=facebook&utm_medium=cpc&utm_campaign=q1_2024_lead_generation_leads_202402",
+    "a": "https://techflow.io/demo-request?utm_source=facebook&utm_medium=cpc&utm_campaign=q1_2024_lead_generation_leads_202402&utm_content=var_a",
+    "b": "https://techflow.io/demo-request?utm_source=facebook&utm_medium=cpc&utm_campaign=q1_2024_lead_generation_leads_202402&utm_content=var_b"
+  },
+  "naming_convention": {
+    "campaign_name": "techflow_inc_meta_leads_202603",
+    "adset_name_template": "techflow_inc_meta_leads_202603_[GEO]_[AUDIENCE]",
+    "ad_name_template": "techflow_inc_meta_leads_202603_[ADSET]_[CREATIVE]_[v##]",
+    "naming_rules": [
+      "Use lowercase with underscores",
+      "Include brand abbreviation at start",
+      "Include channel identifier",
+      "Include objective for context",
+      "Add date code (YYYYMM) for versioning",
+      "Use [GEO] placeholder for geographic targeting",
+      "Use [AUDIENCE] placeholder for audience segment",
+      "Use [CREATIVE] placeholder for creative version",
+      "Use [v##] for version numbering (v01, v02, etc.)"
+    ]
+  },
+  "launch_checklist": [
+    {
+      "category": "tracking",
+      "item": "UTM parameters configured and tested",
+      "status": "complete",
+      "assignee": "analytics_team",
+      "notes": null
+    },
+    {
+      "category": "tracking",
+      "item": "Conversion pixel installed on landing page",
+      "status": "pending",
+      "assignee": "analytics_team",
+      "notes": null
+    },
+    {
+      "category": "tracking",
+      "item": "Conversion events defined and tested",
+      "status": "pending",
+      "assignee": "analytics_team",
+      "notes": null
+    },
+    {
+      "category": "tracking",
+      "item": "Google Analytics goals configured",
+      "status": "pending",
+      "assignee": "analytics_team",
+      "notes": null
+    },
+    {
+      "category": "creative",
+      "item": "1:1 creative assets prepared",
+      "status": "pending",
+      "assignee": "creative_team",
+      "notes": null
+    },
+    {
+      "category": "creative",
+      "item": "9:16 creative assets prepared",
+      "status": "pending",
+      "assignee": "creative_team",
+      "notes": null
+    },
+    {
+      "category": "creative",
+      "item": "16:9 creative assets prepared",
+      "status": "pending",
+      "assignee": "creative_team",
+      "notes": null
+    },
+    {
+      "category": "creative",
+      "item": "Primary text/copy written",
+      "status": "pending",
+      "assignee": "creative_team",
+      "notes": null
+    },
+    {
+      "category": "creative",
+      "item": "Headlines prepared (3-5 variations)",
+      "status": "pending",
+      "assignee": "creative_team",
+      "notes": null
+    },
+    {
+      "category": "creative",
+      "item": "CTA buttons aligned with landing page",
+      "status": "pending",
+      "assignee": "creative_team",
+      "notes": null
+    },
+    {
+      "category": "creative",
+      "item": "Brand guidelines compliance verified",
+      "status": "pending",
+      "assignee": "creative_team",
+      "notes": null
+    },
+    {
+      "category": "targeting",
+      "item": "Geo-targeting configured: US, CA",
+      "status": "complete",
+      "assignee": "paid_team",
+      "notes": null
+    },
+    {
+      "category": "targeting",
+      "item": "Audience segments created",
+      "status": "pending",
+      "assignee": "paid_team",
+      "notes": null
+    },
+    {
+      "category": "targeting",
+      "item": "Audience exclusions configured",
+      "status": "pending",
+      "assignee": "paid_team",
+      "notes": null
+    },
+    {
+      "category": "targeting",
+      "item": "Lookalike/similar audiences prepared",
+      "status": "pending",
+      "assignee": "paid_team",
+      "notes": null
+    },
+    {
+      "category": "budget",
+      "item": "Budget allocation set: 50000.0 USD",
+      "status": "complete",
+      "assignee": "paid_team",
+      "notes": null
+    },
+    {
+      "category": "budget",
+      "item": "Campaign pacing strategy defined",
+      "status": "pending",
+      "assignee": "paid_team",
+      "notes": null
+    },
+    {
+      "category": "budget",
+      "item": "Budget caps and limits configured",
+      "status": "pending",
+      "assignee": "paid_team",
+      "notes": null
+    },
+    {
+      "category": "scheduling",
+      "item": "Campaign schedule set: 2024-02-01 to 2024-03-31",
+      "status": "complete",
+      "assignee": "paid_team",
+      "notes": null
+    },
+    {
+      "category": "scheduling",
+      "item": "Dayparting schedule configured (if applicable)",
+      "status": "pending",
+      "assignee": "paid_team",
+      "notes": null
+    },
+    {
+      "category": "compliance",
+      "item": "Ad policy compliance verified",
+      "status": "pending",
+      "assignee": "paid_team",
+      "notes": null
+    },
+    {
+      "category": "compliance",
+      "item": "Special category disclosures added (if required)",
+      "status": "pending",
+      "assignee": "paid_team",
+      "notes": null
+    },
+    {
+      "category": "compliance",
+      "item": "Landing page compliance checked",
+      "status": "pending",
+      "assignee": "paid_team",
+      "notes": null
+    }
+  ],
+  "tasks": [
+    {
+      "task_id": "TASK-001",
+      "title": "Create campaign structure in ad platform",
+      "description": "Set up campaign, ad sets, and initial settings in meta. Objective: leads, Budget: 50000.0",
+      "assignee": "paid_team",
+      "priority": "high",
+      "dependencies": [],
+      "acceptance_criteria": [
+        "Campaign created with correct objective",
+        "Ad sets configured with targeting",
+        "Budget allocated correctly",
+        "Campaign in draft status for review"
+      ],
+      "estimated_effort": null
+    },
+    {
+      "task_id": "TASK-002",
+      "title": "Configure audience targeting",
+      "description": "Set up audience targeting including geo (US, CA), demographics, and interest targeting: TBD",
+      "assignee": "paid_team",
+      "priority": "high",
+      "dependencies": [],
+      "acceptance_criteria": [
+        "Geo-targeting matches brief",
+        "Audience size is viable",
+        "Exclusions configured",
+        "Targeting documented"
+      ],
+      "estimated_effort": null
+    },
+    {
+      "task_id": "TASK-003",
+      "title": "Set up conversion tracking",
+      "description": "Configure conversion events for Cost Per Lead tracking",
+      "assignee": "paid_team",
+      "priority": "high",
+      "dependencies": [
+        "TASK-002"
+      ],
+      "acceptance_criteria": [
+        "Conversion pixel fired on test",
+        "Events match defined KPIs",
+        "Attribution window set"
+      ],
+      "estimated_effort": null
+    },
+    {
+      "task_id": "TASK-004",
+      "title": "Create 6 ad creatives",
+      "description": "Design 6 ad variations for meta. Formats: 1:1, 9:16, 16:9. Offer: Free 14-day trial + exclusive whitepaper download",
+      "assignee": "creative_team",
+      "priority": "high",
+      "dependencies": [],
+      "acceptance_criteria": [
+        "6 unique creative concepts",
+        "All required formats produced",
+        "Copy aligns with landing page",
+        "Brand guidelines followed",
+        "Assets exported in correct specs"
+      ],
+      "estimated_effort": null
+    },
+    {
+      "task_id": "TASK-005",
+      "title": "Write ad copy variations",
+      "description": "Create primary text, headlines, and CTAs. Offer: Free 14-day trial + exclusive whitepaper download, CTA: Start Your Free Trial",
+      "assignee": "creative_team",
+      "priority": "high",
+      "dependencies": [],
+      "acceptance_criteria": [
+        "3-5 headline variations",
+        "Primary text variations",
+        "CTAs aligned with objective",
+        "Copy reviewed for policy compliance"
+      ],
+      "estimated_effort": null
+    },
+    {
+      "task_id": "TASK-006",
+      "title": "Verify tracking implementation",
+      "description": "Ensure all tracking pixels, UTM parameters, and conversion events are properly configured",
+      "assignee": "analytics_team",
+      "priority": "high",
+      "dependencies": [],
+      "acceptance_criteria": [
+        "Pixel firing verified",
+        "UTM parameters tested",
+        "Conversion events tracked",
+        "GA integration confirmed"
+      ],
+      "estimated_effort": null
+    },
+    {
+      "task_id": "TASK-007",
+      "title": "Set up reporting dashboard",
+      "description": "Create campaign dashboard for tracking Cost Per Lead and secondary metrics",
+      "assignee": "analytics_team",
+      "priority": "medium",
+      "dependencies": [],
+      "acceptance_criteria": [
+        "Dashboard created",
+        "Key metrics visible",
+        "Data refresh configured",
+        "Stakeholder access granted"
+      ],
+      "estimated_effort": null
+    }
+  ],
+  "ready_for_launch": true,
+  "launch_blockers": [],
+  "recommended_next_steps": [
+    "Review generated UTMs with analytics team",
+    "Validate creative specs match platform requirements",
+    "Confirm budget allocation with stakeholders"
+  ],
+  "generated_at": "2026-03-02T18:56:48.671853",
+  "agent_version": "1.0.0"
+}

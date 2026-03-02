@@ -1,0 +1,39 @@
+Client: TechFlow Inc.
+Platform: Meta (Facebook & Instagram)
+Campaign Name: Q1 2024 Lead Generation
+Objective: Lead generation for B2B SaaS product
+
+Budget: $50,000 USD total
+Daily Budget: $1,500
+
+Target Audience:
+- Marketing managers and CMOs
+- Age: 28-55
+- Interest in marketing technology, SaaS, B2B solutions
+
+Target Geo: US and Canada
+
+Timeline:
+- Start Date: 2024-02-01
+- End Date: 2024-03-31
+
+Landing page: https://techflow.io/demo-request
+
+Offer: Free 14-day trial + exclusive whitepaper download
+CTA: "Start Your Free Trial"
+
+Creative Requirements:
+- 1:1 feed ads (3 variations)
+- 9:16 Stories/Reels (2 variations)
+- 16:9 video ads (1 variation)
+
+Primary KPI: Cost Per Lead under $50
+Secondary KPIs:
+- Lead quality score above 7/10
+- Demo booking rate above 15%
+- Email open rate above 25%
+
+Special Requirements:
+- A/B test two different headlines
+- Include social proof (customer testimonials)
+- Highlight integration capabilities

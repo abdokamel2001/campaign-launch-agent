@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Campaign Launch Readiness Agent</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Campaign Launch Readiness Agent</h1>
+      <p class="sub">
+        Paste a campaign brief, run the agent, and get a Launch Pack (JSON + Markdown).
+      </p>
+    </header>
+
+    <section class="panel">
+      <div class="row">
+        <button id="loadComplete" type="button">Load complete example</button>
+        <button id="loadIncomplete" type="button">Load incomplete example</button>
+        <div class="spacer"></div>
+        <button id="runBtn" type="button" class="primary">Run</button>
+      </div>
+
+      <label for="briefInput" class="label">Campaign brief</label>
+      <textarea id="briefInput" placeholder="Paste your brief here..."></textarea>
+
+      <div id="status" class="status"></div>
+    </section>
+
+    <section class="grid">
+      <div class="panel">
+        <h2>Markdown output</h2>
+        <pre id="mdOut" class="output"></pre>
+      </div>
+
+      <div class="panel">
+        <h2>JSON output</h2>
+        <pre id="jsonOut" class="output"></pre>
+      </div>
+    </section>
+
+    <footer>
+      <span id="health"></span>
+    </footer>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
